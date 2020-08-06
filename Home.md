@@ -33,8 +33,11 @@ Fašisti vyhrávajú, ak:
 
 # Príprava hry
 Vyberte kartičku fašistickej strany, ktorá zodpovedá počtu hráčov a umiestnite ju pri kartičku liberálnej strany.
+
 Zamiešajte 11 fašistických a 6 liberálnych zákonov a vytvorte DOBERACÍ BALÍČEK. Karty sú umiestnené lícom nadol. 
+
 Každý hráč dostane obálku obsahujúcu kartu tajnej identity, kartu zodpovedajúcej straníckej príslušnosti, a dve karty hlasovacích lístkov. 
+
 
 Správne rozdelenie identít podľa počtu hráčov:
 * 5-6 hráčov: 1 fašista + Hitler, Hitler pozná straníckeho kolegu.
@@ -49,18 +52,33 @@ _Hra Secret Hitler umožňuje vyšetrovací mechanizmus, ktorý umožňuje hrá�
 Akonáhle sa rozdajú obálky a každý hráč sa v tajnosti pozrie na svoju identitu a príslušnosť, vyberie sa náhodne prvý prezident a položia sa pred neho karty prezidenta aj kancelára.
 
 ## Pokyny na začiatku hry
-V hre pre **5 až 6 hráčov**, prečítajte nasledujúce pokyny všetkým hráčom:
+* V hre pre **5 až 6 hráčov**, prečítajte nasledujúce pokyny všetkým hráčom:
+
 "Všetci zatvorte oči.
+
 Fašista a Hitler, otvorte oči a spoznajte svojho straníckeho kolegu.
-(dlhá pauza)
+
+_(dlhá pauza)_
+
 Fašista a Hitler, zatvorte oči.
+
 Všetci otvorte oči. Ak je niekto zmätený, alebo sa niečo pokazilo, prosím, povedzte to teraz."
 
-V hre pre **7 až 10 hráčov**, prečítajte nasledujúce pokyny všetkým hráčom:
+
+* V hre pre **7 až 10 hráčov**, prečítajte nasledujúce pokyny všetkým hráčom:
+
 "Všetci zatvorte oči a natiahnite pred seba ruku v päsť.
+
 Všetci fašisti okrem Hitlera, otvorte oči a spoznajte svojho straníckeho kolegu, resp. kolegov.
+
 Hitler - stále maj zatvorené oči, ale vystrč svoj palec nahor.
+
 Fašisti, všimnite si, kto má palec nahor - tento hráč je Hitler.
-(dlhá pauza)
+
+_(dlhá pauza)_
+
 Všetci zatvorte oči a dajte dolu ruky. 
+
 Všetci otvorte oči. Ak je niekto zmätený, alebo sa niečo pokazilo, prosím, povedzte to teraz."
+
+# Priebeh hry
