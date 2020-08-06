@@ -1,6 +1,7 @@
 # ![Logo](https://upload.wikimedia.org/wikipedia/en/8/89/Secret_Hitler.svg)
 Vitajte v Nemecku pred druhou svetovou vojnou. V hre Secret Hitler predstavujú hráči nemeckých politikov snažiacich sa udržať krehkú liberálnu vládu a zastaviť príliv fašizmu. Dajte si pozor - existujú medzi vami skrytí fašisti a niekto je dokonca sám Hitler.
-# PREHĽAD
+
+# Prehľad
 Na začiatku hry si každý hráč tajne vylosuje jednu z troch identít: liberál, fašista, alebo Hitler. Liberálov je väčšina, ale nevedia, kto je kto. Fašisti sa v tichosti snažia sabotovať liberálov. Hitler je členom fašistickej strany a fašisti vedia, kto je Hitler. Hitler musí sám prísť na to, kto sú jeho stranícki kolegovia.
 
 Liberáli víťazia uzákonením piatich liberálnych zákonov alebo zabitím Hitlera.
@@ -19,16 +20,24 @@ Fašisti vyhrávajú, ak:
 * Je uzákonených 6 fašistických zákonov, alebo
 * Hitler je zvolený na post kancelára, kedykoľvek po uzákonení tretieho fašistického zákona.
 
-# Obsah
-* 17 kartičiek zákonov (6 liberálnych, 11 fašistických),
-* 10 kartičiek s tajnými identitami,
-* 10 kartičiek so straníckou príslušnosťou,
-* 10 kartičiek volebných lístkov JA!,
-* 10 kartičiek volebných lístkov NEIN!,
-* 1  kartička s pokynmi pre liberálnu stranu,
-* 3  kartičky s pokynmi pre fašistickú stranu (pre 5-6, 7-8 a 9-10 hráčov),
-* 1  kartička Prezident,
-* 1  kartička Kancelár.
+# Obsah balíčku
+* 17 kariet zákonov (6 liberálnych, 11 fašistických),
+* 10 kariet s tajnými identitami,
+* 10 kariet so straníckou príslušnosťou,
+* 10 kariet volebných lístkov JA!,
+* 10 kariet volebných lístkov NEIN!,
+* 1  karta liberálnej strany,
+* 3  karty fašistickej strany (pre 5-6, 7-8 a 9-10 hráčov),
+* 1  karta Prezident,
+* 1  karta Kancelár.
 
 # Príprava hry
+Vyberte kartičku fašistickej strany, ktorá zodpovedá počtu hráčov a umiestnite ju pri kartičku liberálnej strany.
+Zamiešajte 11 fašistických a 6 libeálnych zákonov a vytvorte DOBERACÍ BALÍČEK. Karty sú umiestnené lícom nadol. 
+Každý hráč dostane obálku obsahujúcu kartu tajnej identity, kartu zodpovedajúcej straníckej príslušnosti, a dve karty hlasovacích lístkov. 
+
+### Správne rozdelenie identít podľa počtu hráčov:
+5-6 hráčov: 1 fašista + Hitler, Hitler pozná straníckeho kolegu.
+7-8 hráčov: 2 fašisti + Hitler, fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
+9-10 hráčov: 3 fašisti + Hitler, fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
 
