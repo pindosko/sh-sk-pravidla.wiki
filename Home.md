@@ -48,6 +48,7 @@ _Hra Secret Hitler umožňuje vyšetrovací mechanizmus, ktorý umožňuje hrá�
 
 Akonáhle sa rozdajú obálky a každý hráč sa v tajnosti pozrie na svoju identitu a príslušnosť, vyberie sa náhodne prvý prezident a položia sa pred neho karty prezidenta aj kancelára.
 
+## Pokyny na začiatku hry
 V hre pre **5 až 6 hráčov**, prečítajte nasledujúce pokyny všetkým hráčom:
 "Všetci zatvorte oči.
 Fašista a Hitler, otvorte oči a spoznajte svojho straníckeho kolegu.
