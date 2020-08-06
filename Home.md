@@ -93,9 +93,9 @@ Na začiatku nového kola sa karta prezidenta posúva v smere hodinových ruči�
 Prezidentský kandidát nominuje nového kancelára položením karty kancelára pred spôsobilého hráča. Prezidentský kandidát môže diskutovať s ostatnými, vytvoriť konsenzus
 a zvýšiť šance na úspešné voľby. 
 
-## Spôsobilosť kandidáta na kancelára
+**Spôsobilosť kandidáta na kancelára**
 
-Poslední _zvolení_ prezident a kancelár už využili svoje vládne obdobie a preto nie sú spôsobilí na nomináciu za kancelára. (Obmedzenie na základe posledného vládneho obdobia ovplyvňuje len kandidatúru na post kancelára; ktokoľvek sa môže stať prezidentom, dokonca aj osoba, ktorá bola posledné vládne obdobie kancelárom.)
+Posledná _zvolená_ dvojica prezidenta a kancelára už využila svoje vládne obdobie a preto nie sú spôsobilí na nomináciu za kancelára. (Obmedzenie na základe posledného vládneho obdobia ovplyvňuje len kandidatúru na post kancelára; ktokoľvek sa môže stať prezidentom, dokonca aj osoba, ktorá bola posledné vládne obdobie kancelárom.)
 
 Ak v hre zostáva iba 5 hráčov, iba posledný zvolený kancelár je nespôsobilý na kandidatúru za kancelára; posledný prezident nominovaný byť môže.
 
