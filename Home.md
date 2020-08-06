@@ -82,3 +82,23 @@ Všetci zatvorte oči a dajte dolu ruky.
 Všetci otvorte oči. Ak je niekto zmätený, alebo sa niečo pokazilo, prosím, povedzte to teraz."
 
 # Priebeh hry
+Hra Secret Hitler sa hrá na kolá. Každé kolo má VOĽBY, aby bola zostavená vláda, ZÁKONODARNÉ ZASADANIE, počas ktorého vláda uzákoní nový zákon a fázu VÝKONNÚ, kedy dôjde k vykonaniu právomocí vlády.
+## Voľby
+1. **Prezidentský kandidát**
+
+Na začiatku nového kola sa karta prezidenta posúva v smere hodinových ručičiek k ďalšiemu hráčovi, a to aj v prípade, že hráč bol v predchádzajúcom období členom vlády. Tento hráč je nový prezidentský kandidát.
+
+2. **Nominácia kancelára**
+
+Prezidentský kandidát nominuje nového kancelára položením karty kancelára pred spôsobilého hráča. Prezidentský kandidát môže diskutovať s ostatnými, vytvoriť konsenzus
+a zvýšiť šance na úspešné voľby. 
+
+## Spôsobilosť kandidáta na kancelára
+
+Poslední _zvolení_ prezident a kancelár už využili svoje vládne obdobie a preto nie sú spôsobilí na nomináciu za kancelára. (Obmedzenie na základe posledného vládneho obdobia ovplyvňuje len kandidatúru na post kancelára; ktokoľvek sa môže stať prezidentom, dokonca aj osoba, ktorá bola posledné vládne obdobie kancelárom.)
+
+Ak v hre zostáva iba 5 hráčov, iba posledný zvolený kancelár je nespôsobilý na kandidatúru za kancelára; posledný prezident nominovaný byť môže.
+
+3. **Voľba novej vlády**
+
+Akonáhle
