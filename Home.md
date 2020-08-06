@@ -7,7 +7,7 @@ Na začiatku hry si každý hráč tajne vylosuje jednu z troch identít: liber�
 Liberáli víťazia uzákonením piatich liberálnych zákonov alebo zabitím Hitlera.
 Fašisti víťazia uzákonením šiestich fašistických zákonov, alebo zvolením Hitlera na post kancelára po uzákonení troch fašistických zákonov.
 
-Kedykoľvek sa uzákoní fašistický zákon, úrad sa stáva mocnejším a prezident získava jednorazovú právomoc, ktorú musí použiť pred začiatkom nového kola. Nezáleží na straníckej príslušnosti prezidenta - dokonca aj liberál môže byť v pokušení a uzákoniť fašistický zákon, aby okúsil moc.
+Kedykoľvek sa uzákoní fašistický zákon, úrad sa stáva mocnejším a prezident získava jednorazovú právomoc, ktorú musí použiť pred začiatkom nového kola. Nezáleží na straníckej príslušnosti prezidenta - dokonca aj liberál sa môže dostať do pokušenia a uzákoniť fašistický zákon, aby okúsil moc.
 
 # Cieľ hry
 Každý hráč má tajnú identitu ako člen liberálnej alebo fašistickej strany.
@@ -29,7 +29,8 @@ Fašisti vyhrávajú, ak:
 * 1  karta liberálnej strany,
 * 3  karty fašistickej strany (pre 5-6, 7-8 a 9-10 hráčov),
 * 1  karta Prezident,
-* 1  karta Kancelár.
+* 1  karta Kancelár,
+* 1  karta s QR kódom s odkazom na pravidlá.
 
 # Príprava hry
 Vyberte kartičku fašistickej strany, ktorá zodpovedá počtu hráčov a umiestnite ju pri kartičku liberálnej strany.
@@ -47,7 +48,7 @@ Správne rozdelenie identít podľa počtu hráčov:
 Po naplnení obálok správnymi kartami treba obálky premiešať, aby úlohy jednotlivých hráčov zostali tajomstvom. Každý hráč dostáva jednu náhodne vybranú obálku.
 
 ### _Prečo treba kartu tajnej identity a aj kartu straníckej príslušnosti?_
-_Hra Secret Hitler umožňuje vyšetrovací mechanizmus, ktorý umožňuje hráčom zistiť o ostatných hráčoch ich stranícku príslušnosť, avšak tento mechanizmus funguje iba v prípade, že neodhalí Hitlerovu špeciálnu úlohu. Aby sa toto nestalo, každý hráč má rovnako kartu tajnej identity a kartu straníckej príslušnosti. Hitlerova karta straníckej príslušnosti odhaľuje jeho príslušnosť k fašistickej strane, avšak nedáva žiadnu informáciu o jeho špeciálnej úlohe. Liberáli, ktorí odhalia fašistu, musia sami vydedukovať, či našli obyčajného fašistu, alebo ich vodcu._
+_Hra Secret Hitler umožňuje vyšetrovací mechanizmus, ktorý umožňuje hráčom zistiť o ostatných hráčoch na čej strane sú, avšak tento mechanizmus funguje iba v prípade, že neodhalí Hitlerovu špeciálnu úlohu. Aby sa toto nestalo, každý hráč má rovnako kartu tajnej identity a aj kartu straníckej príslušnosti. Hitlerova karta straníckej príslušnosti odhaľuje jeho príslušnosť k fašistickej strane, avšak nedáva žiadnu informáciu o jeho špeciálnej úlohe. Liberáli, ktorí odhalia fašistu, musia sami vydedukovať, či našli obyčajného fašistu, alebo ich vodcu._
 
 Akonáhle sa rozdajú obálky a každý hráč sa v tajnosti pozrie na svoju identitu a príslušnosť, vyberie sa náhodne prvý prezident a položia sa pred neho karty prezidenta aj kancelára.
 
@@ -101,4 +102,14 @@ Ak v hre zostáva iba 5 hráčov, iba posledný zvolený kancelár je nespôsobi
 
 3. **Voľba novej vlády**
 
-Akonáhle
+Akonáhle prezidentský kandidát nominoval kancelára, celý stôl vrátane kandidátov hlasuje o navrhovanej vláde. Hráči diskutujú a premýšľajú, akým spôsobom budú hlasovať. Po tom, ako je každý pripravený hlasovať, položí lícom nadol pred seba svoj hlasovací lístok. Otočenie kariet prebehne súčasne tak, aby každý videl, ako ste hlasovali.
+
+Ak sa hlasovanie skončí nerozhodne, alebo je väčšina hlasovacích lístkov NEIN!, hlasovanie zlyhalo. Karta prezidenta sa posúva v smere hodinových ručičiek k ďalšiemu hráčovi a volebné počítadlo  sa posúva o jedno políčko doprava.
+
+**Volebné počítadlo:** V prípade, že v troch po sebe idúcich voľbách nezíska navrhovaná vláda nadpolovičnú väčšinu, frustrovaný ľud vezme veci do svojich rúk. 
+
+Odhalí sa vrchná kartička zákona z doberacieho balíčka a umiestni sa na pole príslušnej strany. Prípadnú novozískanú právomoc v tomto kole nikto nemôže využiť. Všetci hráči sa stali spôsobilými zastávať funkciu kancelára v nasledovných voľbách. Po uzákonení nového zákona sa volebné počítadlo vracia do základnej polohy. 
+
+Ak je nadpolovičná väčšina hlasov JA!, sú obaja kandidáti úspešne zvolení do svojich funkcií.
+
+Pokiaľ už bolo uzákonených 3 alebo viac fašistických zákonov, spýtajte sa nového kancelára, či je alebo nie je Hitler. Pokiaľ je skutočne Hitlerom, odhalí svoju identitu a hra okamžite končí víťazstvom fašistov. V opačnom prípade sa pristupuje k zákonodarnému zasadaniu.
