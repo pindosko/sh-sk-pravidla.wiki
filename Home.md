@@ -119,4 +119,60 @@ Odhalí sa vrchná kartička zákona z doberacieho balíčka a umiestni sa na po
 
 Ak je nadpolovičná väčšina hlasov JA!, sú obaja kandidáti úspešne zvolení do svojich funkcií.
 
-Pokiaľ už bolo uzákonených 3 alebo viac fašistických zákonov, spýtajte sa nového kancelára, či je alebo nie je Hitler. Pokiaľ je skutočne Hitlerom, odhalí svoju identitu a hra okamžite končí víťazstvom fašistov. V opačnom prípade sa pristupuje k zákonodarnému zasadaniu.
+Pokiaľ už bolo uzákonených 3 alebo viac fašistických zákonov, spýtajte sa nového kancelára, či je alebo nie je Hitler. Pokiaľ je skutočne Hitlerom, odhalí svoju identitu a hra okamžite končí víťazstvom fašistov. V opačnom prípade majú hráči istotu, že tento kancelár nie je Hitlerom a pristupuje sa k zákonodarnému zasadaniu.
+
+## Zákonodarné zasadanie
+
+Prezident si potiahne tri horné karty z balíčku zákonov, pozrie sa na ne v tajnosti a zahodí jednu politiku lícom nadol na odhadzovací balíček. Zostávajúce dve karty odovzdá kancelárovi, ktorý opäť v tajnosti jednu z nich zahodí a zostávajúcu kartu zákona umiestni lícom nahor na pole príslušnej strany. Tým dôjde k uzákoneniu zákona.
+
+Verbálna a neverbálna komunikácia medzi členmi vlády je počas zákonodarného zasadania zakázaná. Prezident ani kancelár nesmú vyberať karty z balíčku náhodne, miešať balíček, ani nič podobné. Prezident by mal kancelárovi odovzdať dve karty v tom istom okamihu, a to preto, aby nebolo možné rozlišovať reakcie kancelára na jednotlivé karty.
+
+Po zasadaní a uzákonení zákona môžu členovia vlády rozprávať (a aj klamať) o podrobnostiach svojej voľby. **Odhodené karty zákonov by nikdy nemali byť fyzicky odhalené ostatným hráčom. Tí sa musia spoliehať na slová prezidenta a kancelára.**
+
+Pokiaľ po zákonodarnom zasadaní v doberacom balíčku zostalo menej ako tri karty, zamiešajte zostávajúce karty spolu s odhadzovacím balíčkom a vytvorte novú doberaciu kôpku kariet.
+
+V prípade, že vláda uzákoní liberálny alebo fašistický zákon, ktorý negarantuje žiadne prezidentské právomoci, začne nové kolo VOĽBAMI. V prípade, že vláda uzákoní fašistický zákon, ktorý garantuje prezidentskú právomoc, pokračuje sa fázou VÝKONNÁ MOC.
+
+##Výkonná moc
+
+Ak posledný uzákonený zákon garantuje prezidentskú právomoc, prezident ju musí využiť pred skončením daného kola. Pred využitím právomoci sa prezident môže radiť s ostatnými hráčmi a diskutovať ohľadne danej situácie, avšak konečné rozhodnutie leží len na jeho ramenách. Hra nemôže pokračovať, kým prezident nepoužije jeho právomoc. Prezidentské právomoci sú použiteľné iba raz; nehromadia sa, ani ich nemožno preniesť do budúcich kôl.
+
+### Vyšetrovanie 
+
+Prezident si vyberá hráča, ktorý doteraz nebol vyšetrovaný, aby skúmal jeho stranícku príslušnosť. Oznámi nahlas: "Chcem formálne vyšetrovať (meno hráča)." Hráč, ktorý je vyšetrovaný, odovzdá lícom nadol prezidentovi svoju kartu straníckej príslušnosti (nie svoju tajnú identitu). Prezident sa na ňu ako jediný pozrie a následne ju hráčovi vracia. Prezident môže o tom, čo sa dozvedel, verejne hovoriť (a aj klamať!) ostatným hráčom. Žiaden hráč nesmie byť vyšetrovaný počas hry dvakrát.
+
+### Špeciálne voľby
+
+Prezident vyberie ľubovoľného hráča, ten sa stane budúcim prezidentským kandidátom a dostáva do rúk kartu prezidenta. Hociktorý hráč sa môže stať prezidentom - dokonca aj hráč, ktorý bol členom poslednej predošlej vlády. Kandidát nominuje za kancelára spôsobilého hráča a Voľby prebiehajú ako obvykle. **Špeciálne voľby nepreskakujú žiadneho hráča. po Špeciálnych voľbách sa prezidentská karta vracia hráčovi naľavo od hráča, ktorý uzákonil Špeciálne voľby.**
+
+Ak prezident odovzdáva prezidentúru najbližšiemu hráčovi v smere hodinových ručičiek, tento by kandidoval za prezidenta dva razy za sebou: raz v rámci Špeciálnych volieb a raz v rámci klasickej rotácie prezidentskej karty.
+
+### Nahliadnutie do zákonov
+
+Prezident skúma tri horné karty z balíčku zákonov. Následne ich vráti späť, bez zmeny ich poradia.
+
+### Poprava
+
+Prezident vykoná popravu jedného hráča slovami "Odsudzujem ťa na smrť, (meno hráča)." Ak je tento hráč Hitler, odhalí svoju identitu a hra končí víťazstvom liberálov. Pokiaľ tento hráč nie je Hitler, **neodhalí** svoju identitu, ani stranícku príslušnosť, ale je vyradený z hry. Nesmie potom hovoriť, voliť, ani kandidovať do vlády.
+
+## Právo veta
+
+Po uzákonení piatich fašistických zákonov získava vláda oveľa vyššiu moc ovplyvňovať prijímanie nových zákonov. Ide o _permanentnú novú schopnosť_ členov vlády, ktorá umožňuje zahodiť všetky tri potiahnuté zákony, ak **obaja** členovia vlády súhlasia. 
+
+Prezident si potiahne tri horné karty z balíčku zákonov, jednu odhodí lícom nadol a zostávajúce dve posiela kancelárovi ako obvykle. 
+
+Potom môže kancelár tieto dva zákony odmietnuť, keď prednesie: "Chcem vetovať tento program." Pokiaľ prezident súhlasí, oba zákony sú odhodené a karta prezidenta sa pohne v smere hodinových ručičiek ďalšiemu hráčovi. Ak prezident nesúhlasí s vetom, kancelár musí prijať jeden z dvoch zákonov, ktoré obdržal. **Každé použitie práva veta predstavuje neaktívu vládu a volebné počítadlo sa posúva o jedno políčko.**
+
+# Poznámky k stratégii
+
+* **Každý by sa mal tváriť ako liberál.** Liberáli majú číselnú prevahu, fašisti by nemali úžitok zo samovoľného odhalenia svojej príslušnosti. Liberáli by zas mali hovoriť pravdu, klamstvá medzi vlastnými môžu spôsobiť zmätok a značnú nevýhodu.
+
+* **Ak si prvýkrát Hitler, len pamätaj: tvár sa čo najliberálnejšie, ako môžeš.** Len ver svojím straníckym kolegom, že vytvoria tebe vhodné podmienky na uzákonenie liberálnych zákonov, a na ich kolách budú upevňovať fašistickú politiku. Fašisti manipulujú, neprezrádzajú svoje skutočné pohnútky.
+
+* **Liberáli ťažia z pomalej hry a diskusií o nových poznatkoch.** Fašisti ťažia zo zbrklých volieb a zmätku.
+
+* **Fašisti najčastejšie víťazia úspešným zvolením Hitlera za kancelára, nie uzákonením šiestich fašistických zákonov!** Voľba Hitlera nie je nijakým druhotným víťazstvom, je to jadrom úspešnej fašistickej stratégie. 
+
+* **Žiadajte hráčov, aby vysvetlili svoje konanie.** Toto je mimoriadne dôležité pri prezidentských právomociach. Hráči sa môžu pýtať prezidenta a diskutovať, ktorého hráča bude chcieť vyšetrovať/špeciálne zvoliť/popraviť _pred_ samotným aktom.
+
+* **Keď sa uzákoní fašistický zákon, existujú len tri možné dôvody:** Prezident, kancelár, a balíček zákonov. Skúste prísť na to kto (alebo čo) spôsobilo takéto uzákonenie.
