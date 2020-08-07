@@ -46,7 +46,7 @@ Fašisti vyhrávajú, ak:
 * 1  karta s QR kódom s odkazom na pravidlá.
 
 # Príprava hry
-Vyberte kartičku fašistickej strany, ktorá zodpovedá počtu hráčov a umiestnite ju pri kartičku liberálnej strany.
+Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od nej položte **kartu liberálnej strany** a pod túto umiestnite **kartu fašistickej strany**, ktorá zodpovedá požadovanému počtu hráčov. Napravo od týchto kariet sú **pomyselné polia pre jednotlivé uzákonené zákony**. Nad prvými štyrmi pomyselnými poliami liberálnych zákonov sa nachádza **pomyselné volebné počítadlo**, ktorého význam bude ďalej objasnený. Päť pomyselných polí vpravo od karty liberálnej strany položte **kartu odhadzovacieho balíčku**.
 
 Zamiešajte 11 fašistických a 6 liberálnych zákonov a vytvorte DOBERACÍ BALÍČEK. Karty sú umiestnené lícom nadol. 
 
