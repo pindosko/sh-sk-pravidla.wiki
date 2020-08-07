@@ -24,6 +24,9 @@ Fašisti vyhrávajú, ak:
 * Hitler je zvolený na post kancelára, kedykoľvek po uzákonení tretieho fašistického zákona.
 
 # Obsah balíčku
+
+66 kariet, z toho:
+
 * 17 kariet zákonov (6 liberálnych, 11 fašistických),
 * 10 kariet s tajnými identitami,
 * 10 kariet so straníckou príslušnosťou,
@@ -33,6 +36,7 @@ Fašisti vyhrávajú, ak:
 * 3  karty fašistickej strany (pre 5-6, 7-8 a 9-10 hráčov),
 * 1  karta Prezident,
 * 1  karta Kancelár,
+* 2  karty pre doberací balíček a odhadzovací balíček,
 * 1  karta s QR kódom s odkazom na pravidlá.
 
 # Príprava hry
