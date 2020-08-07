@@ -139,25 +139,25 @@ Pokiaľ po zákonodarnom zasadaní v doberacom balíčku zostalo menej ako tri k
 
 V prípade, že vláda uzákoní liberálny alebo fašistický zákon, ktorý negarantuje žiadne prezidentské právomoci, začne nové kolo VOĽBAMI. V prípade, že vláda uzákoní fašistický zákon, ktorý garantuje prezidentskú právomoc, pokračuje sa fázou VÝKONNÁ MOC.
 
-### Výkonná moc
+## Výkonná moc
 
 Ak posledný uzákonený zákon garantuje prezidentskú právomoc, prezident ju musí využiť pred skončením daného kola. Pred využitím právomoci sa prezident môže radiť s ostatnými hráčmi a diskutovať ohľadne danej situácie, avšak konečné rozhodnutie leží len na jeho ramenách. Hra nemôže pokračovať, kým prezident nepoužije jeho právomoc. Prezidentské právomoci sú použiteľné iba raz; nehromadia sa, ani ich nemožno preniesť do budúcich kôl.
 
-**Vyšetrovanie**
+### Vyšetrovanie
 
 Prezident si vyberá hráča, ktorý doteraz nebol vyšetrovaný, aby skúmal jeho stranícku príslušnosť. Oznámi nahlas: "Chcem formálne vyšetrovať (meno hráča)." Hráč, ktorý je vyšetrovaný, odovzdá lícom nadol prezidentovi svoju kartu straníckej príslušnosti (nie svoju tajnú identitu). Prezident sa na ňu ako jediný pozrie a následne ju hráčovi vracia. Prezident môže o tom, čo sa dozvedel, verejne hovoriť (a aj klamať!) ostatným hráčom. Žiaden hráč nesmie byť vyšetrovaný počas hry dvakrát.
 
-**Špeciálne voľby**
+### Špeciálne voľby
 
 Prezident vyberie ľubovoľného hráča, ten sa stane budúcim prezidentským kandidátom a dostáva do rúk kartu prezidenta. Hociktorý hráč sa môže stať prezidentom - dokonca aj hráč, ktorý bol členom poslednej predošlej vlády. Kandidát nominuje za kancelára spôsobilého hráča a Voľby prebiehajú ako obvykle. **Špeciálne voľby nepreskakujú žiadneho hráča. po Špeciálnych voľbách sa prezidentská karta vracia hráčovi naľavo od hráča, ktorý uzákonil Špeciálne voľby.**
 
 Ak prezident odovzdáva prezidentúru najbližšiemu hráčovi v smere hodinových ručičiek, tento by kandidoval za prezidenta dva razy za sebou: raz v rámci Špeciálnych volieb a raz v rámci klasickej rotácie prezidentskej karty.
 
-**Nahliadnutie do zákonov**
+### Nahliadnutie do zákonov
 
 Prezident skúma tri horné karty z balíčku zákonov. Následne ich vráti späť, bez zmeny ich poradia.
 
-**Poprava**
+### Poprava
 
 Prezident vykoná popravu jedného hráča slovami "Odsudzujem ťa na smrť, (meno hráča)." Ak je tento hráč Hitler, odhalí svoju identitu a hra končí víťazstvom liberálov. Pokiaľ tento hráč nie je Hitler, **neodhalí** svoju identitu, ani stranícku príslušnosť, ale je vyradený z hry. Nesmie potom hovoriť, voliť, ani kandidovať do vlády.
 
