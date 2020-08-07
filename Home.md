@@ -1,6 +1,6 @@
 # ![Logo](https://upload.wikimedia.org/wikipedia/en/8/89/Secret_Hitler.svg)
 Vitajte v Nemecku pred druhou svetovou vojnou. V hre Secret Hitler predstavujú hráči nemeckých politikov snažiacich sa udržať krehkú liberálnu vládu a zastaviť príliv fašizmu. Dajte si pozor - existujú medzi vami skrytí fašisti a niekto je dokonca sám Hitler.
-# Obsah
+# Rýchle odkazy
 * [Príprava hry](https://github.com/pindosko/sh-sk-rules/wiki#pr%C3%ADprava-hry)
 * [Pokyny na začiatku hry](https://github.com/pindosko/sh-sk-rules/wiki#pokyny-na-za%C4%8Diatku-hry)
 * [Voľby](https://github.com/pindosko/sh-sk-rules/wiki#vo%C4%BEby)
