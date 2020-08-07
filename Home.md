@@ -1,13 +1,13 @@
 # ![Logo](https://upload.wikimedia.org/wikipedia/en/8/89/Secret_Hitler.svg)
 Vitajte v Nemecku pred druhou svetovou vojnou. V hre Secret Hitler predstavujú hráči nemeckých politikov snažiacich sa udržať krehkú liberálnu vládu a zastaviť príliv fašizmu. Dajte si pozor - existujú medzi vami skrytí fašisti a niekto je dokonca sám Hitler.
 # Rýchle odkazy
-* [Príprava hry](https://github.com/pindosko/sh-sk-rules/wiki#pr%C3%ADprava-hry)
-* [Pokyny na začiatku hry](https://github.com/pindosko/sh-sk-rules/wiki#pokyny-na-za%C4%8Diatku-hry)
-* [Voľby](https://github.com/pindosko/sh-sk-rules/wiki#vo%C4%BEby)
-* [Zákonodarné zasadanie](https://github.com/pindosko/sh-sk-rules/wiki#z%C3%A1konodarn%C3%A9-zasadanie)
-* [Výkonná moc (Prezidentské právomoci)](https://github.com/pindosko/sh-sk-rules/wiki#v%C3%BDkonn%C3%A1-moc)
-* [Právo veta](https://github.com/pindosko/sh-sk-rules/wiki#pr%C3%A1vo-veta)
-* [Poznámky k stratégii](https://github.com/pindosko/sh-sk-rules/wiki#pozn%C3%A1mky-k-strat%C3%A9gii)
+* [Príprava hry](https://github.com/pindosko/sh-sk-pravidla/wiki#pr%C3%ADprava-hry)
+* [Pokyny na začiatku hry](https://github.com/pindosko/sh-sk-pravidla/wiki#pokyny-na-za%C4%8Diatku-hry)
+* [Voľby](https://github.com/pindosko/sh-sk-pravidla/wiki#vo%C4%BEby)
+* [Zákonodarné zasadanie](https://github.com/pindosko/sh-sk-pravidla/wiki#z%C3%A1konodarn%C3%A9-zasadanie)
+* [Výkonná moc (Prezidentské právomoci)](https://github.com/pindosko/sh-sk-pravidla/wiki#v%C3%BDkonn%C3%A1-moc)
+* [Právo veta](https://github.com/pindosko/sh-sk-pravidla/wiki#pr%C3%A1vo-veta)
+* [Poznámky k stratégii](https://github.com/pindosko/sh-sk-pravidla/wiki#pozn%C3%A1mky-k-strat%C3%A9gii)
 
 
 # Prehľad
