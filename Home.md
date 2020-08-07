@@ -48,6 +48,10 @@ Fašisti vyhrávajú, ak:
 # Príprava hry
 Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od nej položte **kartu liberálnej strany** a pod túto umiestnite **kartu fašistickej strany**, ktorá zodpovedá požadovanému počtu hráčov. Napravo od týchto kariet sú **pomyselné polia pre jednotlivé uzákonené zákony**. Nad prvými štyrmi pomyselnými poliami liberálnych zákonov sa nachádza **pomyselné volebné počítadlo**, ktorého význam bude ďalej objasnený. Päť pomyselných polí vpravo od karty liberálnej strany položte **kartu odhadzovacieho balíčku**.
 
+Hracie pole by malo vyzerať podobne, ako táto schéma:
+
+![Imgur](https://imgur.com/JlEaYOQ)
+
 Zamiešajte 11 fašistických a 6 liberálnych zákonov a vytvorte DOBERACÍ BALÍČEK. Karty sú umiestnené lícom nadol. 
 
 Každý hráč dostane obálku obsahujúcu kartu tajnej identity, kartu zodpovedajúcej straníckej príslušnosti, a dve karty hlasovacích lístkov. 
