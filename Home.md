@@ -46,7 +46,7 @@ Fašisti vyhrávajú, ak:
 * 1  karta s QR kódom s odkazom na pravidlá.
 
 # Príprava hry
-Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od nej položte **kartu liberálnej strany** a pod túto umiestnite **kartu fašistickej strany**, ktorá zodpovedá požadovanému počtu hráčov. Napravo od týchto kariet sú **pomyselné polia pre jednotlivé uzákonené zákony**. Nad prvými štyrmi pomyselnými poliami liberálnych zákonov sa nachádza **pomyselné volebné počítadlo**, ktorého význam bude ďalej objasnený. Päť pomyselných polí vpravo od karty liberálnej strany položte **kartu odhadzovacieho balíčku**.
+Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od nej položte **kartu liberálnej strany** a pod túto umiestnite **kartu fašistickej strany**, ktorá zodpovedá požadovanému počtu hráčov. Napravo od týchto kariet sú **pomyselné polia pre jednotlivé uzákonené zákony**. Nad prvými štyrmi pomyselnými poliami liberálnych zákonov sa nachádza **pomyselné volebné počítadlo**, ktorého význam bude ďalej objasnený. S medzerou piatich pomyselných polí napravo od karty liberálnej strany položte **kartu odhadzovacieho balíčku**.
 
 Hracie pole by malo vyzerať podobne, ako táto schéma:
 
@@ -56,11 +56,10 @@ Zamiešajte 11 fašistických a 6 liberálnych zákonov a vytvorte DOBERACÍ BAL
 
 Každý hráč dostane obálku obsahujúcu kartu tajnej identity, kartu zodpovedajúcej straníckej príslušnosti, a dve karty hlasovacích lístkov. 
 
-
 Správne rozdelenie identít podľa počtu hráčov:
-* 5-6 hráčov: 1 fašista + Hitler, Hitler pozná straníckeho kolegu.
-* 7-8 hráčov: 2 fašisti + Hitler, fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
-* 9-10 hráčov: 3 fašisti + Hitler, fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
+* 5-6 hráčov: 1 fašista + Hitler, zbytok liberáli. Hitler pozná straníckeho kolegu.
+* 7-8 hráčov: 2 fašisti + Hitler, zbytok liberáli. Fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
+* 9-10 hráčov: 3 fašisti + Hitler, zbytok liberáli. Fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
 
 Po naplnení obálok správnymi kartami treba obálky premiešať, aby úlohy jednotlivých hráčov zostali tajomstvom. Každý hráč dostáva jednu náhodne vybranú obálku.
 
