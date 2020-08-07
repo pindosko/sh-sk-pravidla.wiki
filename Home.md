@@ -152,7 +152,7 @@ Prezident si vyberá hráča, ktorý doteraz nebol vyšetrovaný, aby skúmal je
 
 ### Špeciálne voľby
 
-Prezident vyberie ľubovoľného hráča, ten sa stane budúcim prezidentským kandidátom a dostáva do rúk kartu prezidenta. Hociktorý hráč sa môže stať prezidentom - dokonca aj hráč, ktorý bol členom poslednej predošlej vlády. Kandidát nominuje za kancelára spôsobilého hráča a Voľby prebiehajú ako obvykle. **Špeciálne voľby nepreskakujú žiadneho hráča. po Špeciálnych voľbách sa prezidentská karta vracia hráčovi naľavo od hráča, ktorý uzákonil Špeciálne voľby.**
+Prezident vyberie ľubovoľného hráča, ten sa stane budúcim prezidentským kandidátom a dostáva do rúk kartu prezidenta. Hociktorý hráč sa môže stať prezidentom - dokonca aj hráč, ktorý bol členom poslednej predošlej vlády. Kandidát nominuje za kancelára spôsobilého hráča a Voľby prebiehajú ako obvykle. **Špeciálne voľby nepreskakujú žiadneho hráča. Po Špeciálnych voľbách sa prezidentská karta vracia hráčovi naľavo od hráča, ktorý uzákonil Špeciálne voľby.**
 
 Ak prezident odovzdáva prezidentúru najbližšiemu hráčovi v smere hodinových ručičiek, tento by kandidoval za prezidenta dva razy za sebou: raz v rámci Špeciálnych volieb a raz v rámci klasickej rotácie prezidentskej karty.
 
