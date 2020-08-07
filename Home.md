@@ -1,3 +1,5 @@
+(Preklad z anglického originálu a českého prekladu (by Arny): Pindosko.)
+
 # ![Logo](https://upload.wikimedia.org/wikipedia/en/8/89/Secret_Hitler.svg)
 Vitajte v Nemecku pred druhou svetovou vojnou. V hre Secret Hitler hráči predstavujú nemeckých politikov snažiacich sa udržať krehkú liberálnu vládu a zastaviť príliv fašizmu. Dajte si pozor - existujú medzi vami skrytí fašisti a niekto je dokonca sám Hitler.
 # Rýchle odkazy
