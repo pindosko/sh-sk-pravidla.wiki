@@ -6,9 +6,9 @@ _(Preklad z anglického originálu a českého prekladu (by Arny): Pindosko.)_
 # Rýchle odkazy
 * [Príprava hry](https://github.com/pindosko/sh-sk-pravidla/wiki#pr%C3%ADprava-hry)
 * [Pokyny na začiatku hry](https://github.com/pindosko/sh-sk-pravidla/wiki#pokyny-na-za%C4%8Diatku-hry)
-* [Voľby](https://github.com/pindosko/sh-sk-pravidla/wiki#vo%C4%BEby)
-* [Zákonodarné zasadanie](https://github.com/pindosko/sh-sk-pravidla/wiki#z%C3%A1konodarn%C3%A9-zasadanie)
-* [Výkonná moc (Prezidentské právomoci)](https://github.com/pindosko/sh-sk-pravidla/wiki#v%C3%BDkonn%C3%A1-moc)
+* [I. Voľby](https://github.com/pindosko/sh-sk-pravidla/wiki#i-vo%C4%BEby)
+* [II. Zákonodarné zasadanie](https://github.com/pindosko/sh-sk-pravidla/wiki#ii-z%C3%A1konodarn%C3%A9-zasadanie)
+* [III. Výkonná moc (Prezidentské právomoci)](https://github.com/pindosko/sh-sk-pravidla/wiki#iii-v%C3%BDkonn%C3%A1-moc)
 * [Právo veta](https://github.com/pindosko/sh-sk-pravidla/wiki#pr%C3%A1vo-veta)
 * [Poznámky k stratégii](https://github.com/pindosko/sh-sk-pravidla/wiki#pozn%C3%A1mky-k-strat%C3%A9gii)
 
