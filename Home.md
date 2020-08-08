@@ -1,7 +1,7 @@
 # ![Logo](https://upload.wikimedia.org/wikipedia/en/8/89/Secret_Hitler.svg)
-Vitajte v Nemecku pred druhou svetovou vojnou. V hre Secret Hitler hráči predstavujú nemeckých politikov snažiacich sa udržať krehkú liberálnu vládu a zastaviť príliv fašizmu. Dajte si pozor - existujú medzi vami skrytí fašisti a niekto je dokonca sám Hitler.
+_Píše sa rok 1932. Nachádzate sa v Nemecku pred druhou svetovou vojnou. V hre Secret Hitler hráči predstavujú nemeckých politikov snažiacich sa udržať krehkú liberálnu vládu a zastaviť príliv fašizmu. Dajte si pozor - medzi vami sedia aj skrytí fašisti a niekto je dokonca sám Hitler._
 
-(Preklad z anglického originálu a českého prekladu (by Arny): Pindosko.)
+_(Preklad z anglického originálu a českého prekladu (by Arny): Pindosko.)_
 
 # Rýchle odkazy
 * [Príprava hry](https://github.com/pindosko/sh-sk-pravidla/wiki#pr%C3%ADprava-hry)
@@ -33,10 +33,9 @@ Fašisti vyhrávajú, ak:
 * Hitler je zvolený na post kancelára, kedykoľvek po uzákonení tretieho fašistického zákona.
 
 # Obsah balíčku
-
 66 kariet, z toho:
 
-* 17 kariet zákonov (6 liberálnych, 11 fašistických),
+* 17 kariet zákonov (6 liberálnych a 11 fašistických),
 * 10 kariet s tajnými identitami,
 * 10 kariet so straníckou príslušnosťou,
 * 10 kariet volebných lístkov JA!,
@@ -49,7 +48,9 @@ Fašisti vyhrávajú, ak:
 * 1  karta s QR kódom s odkazom na pravidlá.
 
 # Príprava hry
-Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od nej položte **kartu liberálnej strany** a pod túto umiestnite **kartu fašistickej strany**, ktorá zodpovedá požadovanému počtu hráčov. Napravo od týchto kariet sú **pomyselné polia pre jednotlivé uzákonené zákony**. Nad prvými štyrmi pomyselnými poliami liberálnych zákonov sa nachádza **pomyselné volebné počítadlo**, ktorého význam bude ďalej objasnený. S medzerou piatich pomyselných polí napravo od karty liberálnej strany položte **kartu odhadzovacieho balíčku**.
+Slovenský preklad tejto hry je upravený na vreckovú verziu bez straníckych dosiek. Tie sú nahradené kompaktnými kartičkami s piktogramami na líci a s vysvetlivkami na rube karty. 
+
+Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od nej položte **kartu liberálnej strany** a pod túto umiestnite **kartu fašistickej strany**, ktorá zodpovedá požadovanému počtu hráčov. Napravo od týchto kariet sú **pomyselné polia pre jednotlivé uzákonené zákony**. Nad prvými štyrmi pomyselnými poliami liberálnych zákonov sa nachádza **pomyselné volebné počítadlo**, ktorého význam bude ďalej objasnený. Ako token volebného počítadla možno použiť ľubovoľný objekt vhodnej veľkosti, napríklad mincu. S medzerou piatich pomyselných polí napravo od karty liberálnej strany položte **kartu odhadzovacieho balíčku**.
 
 Hracie pole by malo vyzerať podobne, ako táto schéma:
 
@@ -60,9 +61,9 @@ Zamiešajte 11 fašistických a 6 liberálnych zákonov a vytvorte DOBERACÍ BAL
 Každý hráč dostane obálku obsahujúcu kartu tajnej identity, kartu zodpovedajúcej straníckej príslušnosti, a dve karty hlasovacích lístkov. 
 
 Správne rozdelenie identít podľa počtu hráčov:
-* 5-6 hráčov: 1 fašista + Hitler, zbytok liberáli. Hitler pozná straníckeho kolegu.
-* 7-8 hráčov: 2 fašisti + Hitler, zbytok liberáli. Fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
-* 9-10 hráčov: 3 fašisti + Hitler, zbytok liberáli. Fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.
+* 5-6 hráčov: 1 fašista + Hitler, zbytok liberáli. (Hitler pozná straníckeho kolegu.)
+* 7-8 hráčov: 2 fašisti + Hitler, zbytok liberáli. (Fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.)
+* 9-10 hráčov: 3 fašisti + Hitler, zbytok liberáli. (Fašisti vedia, kto je Hitler, Hitler nepozná straníckych kolegov.)
 
 Po naplnení obálok správnymi kartami treba obálky premiešať, aby úlohy jednotlivých hráčov zostali tajomstvom. Každý hráč dostáva jednu náhodne vybranú obálku.
 
@@ -103,7 +104,7 @@ Všetci otvorte oči. Ak je niekto zmätený, alebo sa niečo pokazilo, prosím,
 
 # Priebeh hry
 Hra Secret Hitler sa hrá na kolá. Každé kolo má VOĽBY, aby bola zostavená vláda, ZÁKONODARNÉ ZASADANIE, počas ktorého vláda uzákoní nový zákon a fázu VÝKONNÚ, kedy dôjde k vykonaniu právomocí vlády.
-## Voľby
+## I. Voľby
 1. **Prezidentský kandidát**
 
 Na začiatku nového kola sa karta prezidenta posúva v smere hodinových ručičiek k ďalšiemu hráčovi, a to aj v prípade, že hráč bol v predchádzajúcom období členom vlády. Tento hráč je nový prezidentský kandidát.
@@ -123,17 +124,17 @@ Ak v hre zostáva iba 5 hráčov, iba posledný zvolený kancelár je nespôsobi
 
 Akonáhle prezidentský kandidát nominoval kancelára, celý stôl vrátane kandidátov hlasuje o navrhovanej vláde. Hráči diskutujú a premýšľajú, akým spôsobom budú hlasovať. Po tom, ako je každý pripravený hlasovať, položí lícom nadol pred seba svoj hlasovací lístok. Otočenie kariet prebehne súčasne tak, aby každý videl, ako ste hlasovali.
 
-Ak sa hlasovanie skončí nerozhodne, alebo je väčšina hlasovacích lístkov NEIN!, hlasovanie zlyhalo. Karta prezidenta sa posúva v smere hodinových ručičiek k ďalšiemu hráčovi a volebné počítadlo  sa posúva o jedno políčko doprava.
+Ak sa hlasovanie skončí nerozhodne, alebo je väčšina hlasovacích lístkov NEIN!, hlasovanie zlyhalo. Karta prezidenta sa posúva v smere hodinových ručičiek k ďalšiemu hráčovi a token volebného počítadla sa posúva o jedno políčko doprava.
 
 **Volebné počítadlo:** V prípade, že v troch po sebe idúcich voľbách nezíska navrhovaná vláda nadpolovičnú väčšinu, frustrovaný ľud vezme veci do svojich rúk. 
 
-Odhalí sa vrchná kartička zákona z doberacieho balíčka a umiestni sa na pole príslušnej strany. Prípadnú novozískanú právomoc v tomto kole nikto nemôže využiť. Všetci hráči sa stali spôsobilými zastávať funkciu kancelára v nasledovných voľbách. Po uzákonení nového zákona sa volebné počítadlo vracia do základnej polohy. 
+Odhalí sa vrchná kartička zákona z doberacieho balíčka a umiestni sa na pole príslušnej strany. Prípadnú novozískanú právomoc v tomto kole nikto nemôže využiť. Všetci hráči sa stali spôsobilými zastávať funkciu kancelára v nasledovných voľbách. Po uzákonení nového zákona sa token volebného počítadla vracia do základnej polohy. 
 
 Ak je nadpolovičná väčšina hlasov JA!, sú obaja kandidáti úspešne zvolení do svojich funkcií.
 
 Pokiaľ už bolo uzákonených 3 alebo viac fašistických zákonov, spýtajte sa nového kancelára, či je alebo nie je Hitler. Pokiaľ je skutočne Hitlerom, odhalí svoju identitu a hra okamžite končí víťazstvom fašistov. V opačnom prípade majú hráči istotu, že tento kancelár nie je Hitlerom a pristupuje sa k zákonodarnému zasadaniu.
 
-## Zákonodarné zasadanie
+## II. Zákonodarné zasadanie
 
 Prezident si potiahne tri horné karty z balíčku zákonov, pozrie sa na ne v tajnosti a zahodí jednu politiku lícom nadol na odhadzovací balíček. Zostávajúce dve karty odovzdá kancelárovi, ktorý opäť v tajnosti jednu z nich zahodí a zostávajúcu kartu zákona umiestni lícom nahor na pole príslušnej strany. Tým dôjde k uzákoneniu zákona.
 
@@ -145,7 +146,7 @@ Pokiaľ po zákonodarnom zasadaní v doberacom balíčku zostalo menej ako tri k
 
 V prípade, že vláda uzákoní liberálny alebo fašistický zákon, ktorý negarantuje žiadne prezidentské právomoci, začne nové kolo VOĽBAMI. V prípade, že vláda uzákoní fašistický zákon, ktorý garantuje prezidentskú právomoc, pokračuje sa fázou VÝKONNÁ MOC.
 
-## Výkonná moc
+## III. Výkonná moc
 
 Ak posledný uzákonený zákon garantuje prezidentskú právomoc, prezident ju musí využiť pred skončením daného kola. Pred využitím právomoci sa prezident môže radiť s ostatnými hráčmi a diskutovať ohľadne danej situácie, avšak konečné rozhodnutie leží len na jeho ramenách. Hra nemôže pokračovať, kým prezident nepoužije jeho právomoc. Prezidentské právomoci sú použiteľné iba raz; nehromadia sa, ani ich nemožno preniesť do budúcich kôl.
 
@@ -153,11 +154,11 @@ Ak posledný uzákonený zákon garantuje prezidentskú právomoc, prezident ju 
 
 Prezident si vyberá hráča, ktorý doteraz nebol vyšetrovaný, aby skúmal jeho stranícku príslušnosť. Oznámi nahlas: "Chcem formálne vyšetrovať (meno hráča)." Hráč, ktorý je vyšetrovaný, odovzdá lícom nadol prezidentovi svoju kartu straníckej príslušnosti (nie svoju tajnú identitu). Prezident sa na ňu ako jediný pozrie a následne ju hráčovi vracia. Prezident môže o tom, čo sa dozvedel, verejne hovoriť (a aj klamať!) ostatným hráčom. Žiaden hráč nesmie byť vyšetrovaný počas hry dvakrát.
 
-### Špeciálne voľby
+### Špeciálna voľba
 
-Prezident vyberie ľubovoľného hráča, ten sa stane budúcim prezidentským kandidátom a dostáva do rúk kartu prezidenta. Hociktorý hráč sa môže stať prezidentom - dokonca aj hráč, ktorý bol členom poslednej predošlej vlády. Kandidát nominuje za kancelára spôsobilého hráča a Voľby prebiehajú ako obvykle. **Špeciálne voľby nepreskakujú žiadneho hráča. Po Špeciálnych voľbách sa prezidentská karta vracia hráčovi naľavo od hráča, ktorý uzákonil Špeciálne voľby.**
+Prezident vyberie ľubovoľného hráča, ten sa stane budúcim prezidentským kandidátom a dostáva do rúk kartu prezidenta. Hociktorý hráč sa môže stať prezidentom - dokonca aj hráč, ktorý bol členom poslednej predošlej vlády. Kandidát nominuje za kancelára spôsobilého hráča a Voľby prebiehajú ako obvykle. **Špeciálna voľba nepreskakuje žiadneho hráča. Po Špeciálnej voľbe sa prezidentská karta vracia hráčovi naľavo od hráča, ktorý uzákonil Špeciálnu voľbu.**
 
-Ak prezident odovzdáva prezidentúru najbližšiemu hráčovi v smere hodinových ručičiek, tento by kandidoval za prezidenta dva razy za sebou: raz v rámci Špeciálnych volieb a raz v rámci klasickej rotácie prezidentskej karty.
+Ak prezident odovzdáva prezidentúru najbližšiemu hráčovi v smere hodinových ručičiek, tento by kandidoval za prezidenta dva razy za sebou: raz v rámci Špeciálnej voľby a raz v rámci klasickej rotácie prezidentskej karty.
 
 ### Nahliadnutie do zákonov
 
@@ -165,7 +166,7 @@ Prezident skúma tri horné karty z balíčku zákonov. Následne ich vráti sp�
 
 ### Poprava
 
-Prezident vykoná popravu jedného hráča slovami "Odsudzujem ťa na smrť, (meno hráča)." Ak je tento hráč Hitler, odhalí svoju identitu a hra končí víťazstvom liberálov. Pokiaľ tento hráč nie je Hitler, **neodhalí** svoju identitu, ani stranícku príslušnosť, ale je vyradený z hry. Nesmie potom hovoriť, voliť, ani kandidovať do vlády.
+Prezident vykoná popravu jedného hráča slovami "Odsudzujem ťa na smrť, (meno hráča)." Ak je tento hráč Hitler, odhalí svoju identitu a hra končí víťazstvom liberálov. Pokiaľ tento hráč nie je Hitler, **neodhalí** svoju identitu, ani stranícku príslušnosť, ale je vyradený z hry. Nesmie potom rozprávať, voliť, ani kandidovať do vlády.
 
 ## Právo veta
 
