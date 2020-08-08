@@ -54,7 +54,7 @@ Na stôl umiestnite **kartu doberacieho balíčku**. Pohľadom zhora, vpravo od 
 
 Hracie pole by malo vyzerať podobne, ako táto schéma:
 
-![Schema](https://i.imgur.com/JlEaYOQ.png)
+![Schema](https://i.imgur.com/hcGuDGa.png)
 
 Zamiešajte 11 fašistických a 6 liberálnych zákonov a vytvorte DOBERACÍ BALÍČEK. Karty sú umiestnené lícom nadol. 
 
