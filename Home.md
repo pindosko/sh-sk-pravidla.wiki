@@ -8,7 +8,7 @@ _(Preklad z anglického originálu a českého prekladu (by Arny): Pindosko.)_
 * [Pokyny na začiatku hry](https://github.com/pindosko/sh-sk-pravidla/wiki#pokyny-na-za%C4%8Diatku-hry)
 * [I. Voľby](https://github.com/pindosko/sh-sk-pravidla/wiki#i-vo%C4%BEby)
 * [II. Zákonodarné zasadanie](https://github.com/pindosko/sh-sk-pravidla/wiki#ii-z%C3%A1konodarn%C3%A9-zasadanie)
-* [III. Výkonná moc (Prezidentské právomoci)](https://github.com/pindosko/sh-sk-pravidla/wiki#iii-v%C3%BDkonn%C3%A1-moc)
+* [III. Nariadenie prezidenta (Prezidentské právomoci)](https://github.com/pindosko/sh-sk-pravidla/wiki#iii-nariadenie-prezidenta)
 * [Právo veta](https://github.com/pindosko/sh-sk-pravidla/wiki#pr%C3%A1vo-veta)
 * [Poznámky k stratégii](https://github.com/pindosko/sh-sk-pravidla/wiki#pozn%C3%A1mky-k-strat%C3%A9gii)
 
@@ -146,7 +146,7 @@ Pokiaľ po zákonodarnom zasadaní v doberacom balíčku zostalo menej ako tri k
 
 V prípade, že vláda uzákoní liberálny alebo fašistický zákon, ktorý negarantuje žiadne prezidentské právomoci, začne nové kolo VOĽBAMI. V prípade, že vláda uzákoní fašistický zákon, ktorý garantuje prezidentskú právomoc, pokračuje sa fázou VÝKONNÁ MOC.
 
-## III. Výkonná moc
+## III. Nariadenie prezidenta
 
 Ak posledný uzákonený zákon garantuje prezidentskú právomoc, prezident ju musí využiť pred skončením daného kola. Pred využitím právomoci sa prezident môže radiť s ostatnými hráčmi a diskutovať ohľadne danej situácie, avšak konečné rozhodnutie leží len na jeho ramenách. Hra nemôže pokračovať, kým prezident nepoužije jeho právomoc. Prezidentské právomoci sú použiteľné iba raz; nehromadia sa, ani ich nemožno preniesť do budúcich kôl.
 
